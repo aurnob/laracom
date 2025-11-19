@@ -1,0 +1,6 @@
+name,description,vendor_id,variants
+Boots,Leather boots,1,"[{""sku"":""BOOT-V1"",""price"":150,""quantity"":25,""attributes"":{""size"":""42"",""color"":""Red""}}]"
+Hat,Cotton hat,2,"[{""sku"":""HAT-V1"",""price"":25,""quantity"":10,""attributes"":{""size"":""M"",""color"":""Blue""}}]"
+T-Shirt,Cotton printed shirt,1,"[{""sku"":""TSHIRT-V1"",""price"":12.5,""quantity"":30,""attributes"":{""size"":""L"",""color"":""Black""}},{""sku"":""TSHIRT-V2"",""price"":12.5,""quantity"":20,""attributes"":{""size"":""XL"",""color"":""Black""}}]"
+Sneakers,Running shoes,3,"[{""sku"":""SNK-V1"",""price"":55,""quantity"":15,""attributes"":{""size"":""40"",""color"":""White""}}]"
+Backpack,Travel backpack,1,"[{""sku"":""BAG-V1"",""price"":45,""quantity"":8,""attributes"":{""capacity"":""30L"",""color"":""Green""}}]"

@@ -1,0 +1,449 @@
+{
+	"info": {
+		"_postman_id": "41b60035-ca07-4528-95ff-0aa30978fd15",
+		"name": "eCom",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "31476099"
+	},
+	"item": [
+		{
+			"name": "Login",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"admin@example.com\",\r\n    \"password\": \"password\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/v1/login",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"login"
+					],
+					"query": [
+						{
+							"key": "email",
+							"value": null,
+							"disabled": true
+						},
+						{
+							"key": "password",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ProductStore",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzM4ODcwNywiZXhwIjoxNzYzMzkyMzA3LCJuYmYiOjE3NjMzODg3MDcsImp0aSI6InBjR0ZjM2w0Y3JxRExWT3AiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.5bEqaTknei2d7Mem5AJhDw-HjGGMhqsLWGI5D3ksKA0"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"T-Prod\",\r\n    \"description\": \"test prod\",\r\n    \"sku\": \"TSH-001\",\r\n    \"price\": 29.99\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/api/v1/products",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"products"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "test prod",
+							"disabled": true
+						},
+						{
+							"key": "description",
+							"value": "test desc",
+							"disabled": true
+						},
+						{
+							"key": "price",
+							"value": "50",
+							"disabled": true
+						},
+						{
+							"key": "sku",
+							"value": "1234",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ProductList",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzQ5MDcwNCwiZXhwIjoxNzYzNDk0MzA0LCJuYmYiOjE3NjM0OTA3MDQsImp0aSI6IkJYSHZLcUxDS0V1eEFiYmUiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.mUu5D_rudUKgGoKfrSqxK7GnX2UdB_CMxR9lGv2z-iI"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": "{{baseURL}}/products"
+			},
+			"response": []
+		},
+		{
+			"name": "ProductShow",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzQwMTY4MiwiZXhwIjoxNzYzNDA1MjgyLCJuYmYiOjE3NjM0MDE2ODIsImp0aSI6InduR2EyeE9zaU5aSm1HNTMiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.23hXqP0oG8nTXk67jQdDaetNevcQxKEZULfqqkuJRhM"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": "{{baseURL}}/api/v1/products/1"
+			},
+			"response": []
+		},
+		{
+			"name": "ProductUpdate",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzM4ODcwNywiZXhwIjoxNzYzMzkyMzA3LCJuYmYiOjE3NjMzODg3MDcsImp0aSI6InBjR0ZjM2w0Y3JxRExWT3AiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.5bEqaTknei2d7Mem5AJhDw-HjGGMhqsLWGI5D3ksKA0"
+					}
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"price\": 29.99\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{baseURL}}/api/v1/products/1"
+			},
+			"response": []
+		},
+		{
+			"name": "ProductImport",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzQwMDg0NiwiZXhwIjoxNzYzNDA0NDQ2LCJuYmYiOjE3NjM0MDA4NDYsImp0aSI6Imh4a01GaU5Ec1dGVXVueWIiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.LuP5NyO09LxekGNhP_iWHTgnL4rseHZLdIbRxWkzHU0"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/C:/Users/Salam/Desktop/test.csv"
+						}
+					]
+				},
+				"url": "{{baseURL}}/api/v1/products/import"
+			},
+			"response": []
+		},
+		{
+			"name": "ProductDelete",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzM4OTQzNSwiZXhwIjoxNzYzMzkzMDM1LCJuYmYiOjE3NjMzODk0MzUsImp0aSI6IjRVWW45VnM3b1FWZ3JvSEIiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.Gvz2oIM1bUTez1ANqmPNfO_Z55JzfCvPXZ1eOQyw9V8"
+					}
+				},
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": "{{baseURL}}/api/v1/products/3"
+			},
+			"response": []
+		},
+		{
+			"name": "ProductSearch",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzQwMTY4MiwiZXhwIjoxNzYzNDA1MjgyLCJuYmYiOjE3NjM0MDE2ODIsImp0aSI6InduR2EyeE9zaU5aSm1HNTMiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.23hXqP0oG8nTXk67jQdDaetNevcQxKEZULfqqkuJRhM"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "{{baseURL}}/api/v1/products/search?q=cotton",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"products",
+						"search"
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "cotton"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "OrderStore",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzQ3OTQ1MiwiZXhwIjoxNzYzNDgzMDUyLCJuYmYiOjE3NjM0Nzk0NTIsImp0aSI6ImRrWlFmWVBFOGxtanNYVk4iLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.UGGP1t2poAnhlfgOlf-wOxr2Bq2s3amHzVKx2hQAqQw"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"items\": [\r\n    {\r\n      \"variant_id\": 1,\r\n      \"quantity\": 2,\r\n      \"price\": 499.99\r\n    }\r\n  ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{baseURL}}/api/v1/orders"
+			},
+			"response": []
+		},
+		{
+			"name": "OrderList",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzQ5MDcwNCwiZXhwIjoxNzYzNDk0MzA0LCJuYmYiOjE3NjM0OTA3MDQsImp0aSI6IkJYSHZLcUxDS0V1eEFiYmUiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.mUu5D_rudUKgGoKfrSqxK7GnX2UdB_CMxR9lGv2z-iI"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": "{{baseURL}}/orders"
+			},
+			"response": []
+		},
+		{
+			"name": "OrderShow",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": "{{baseURL}}/api/v1/order/1"
+			},
+			"response": []
+		},
+		{
+			"name": "OrderCancel",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzQ5MDcwNCwiZXhwIjoxNzYzNDk0MzA0LCJuYmYiOjE3NjM0OTA3MDQsImp0aSI6IkJYSHZLcUxDS0V1eEFiYmUiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.mUu5D_rudUKgGoKfrSqxK7GnX2UdB_CMxR9lGv2z-iI"
+					}
+				},
+				"method": "POST",
+				"header": [],
+				"url": "{{baseURL}}/orders/2/cancel"
+			},
+			"response": []
+		},
+		{
+			"name": "InventoryAdd",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzQ5MDcwNCwiZXhwIjoxNzYzNDk0MzA0LCJuYmYiOjE3NjM0OTA3MDQsImp0aSI6IkJYSHZLcUxDS0V1eEFiYmUiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.mUu5D_rudUKgGoKfrSqxK7GnX2UdB_CMxR9lGv2z-iI"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"quantity\": 10,\r\n  \"reason\": \"Purchase received\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{baseURL}}/variants/7/stock"
+			},
+			"response": []
+		},
+		{
+			"name": "InventoryShow",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": ""
+			},
+			"response": []
+		},
+		{
+			"name": "OrderStatus",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbGFyYWNvbS50ZXN0L2FwaS92MS9sb2dpbiIsImlhdCI6MTc2MzU3Nzg0NCwiZXhwIjoxNzYzNTgxNDQ0LCJuYmYiOjE3NjM1Nzc4NDQsImp0aSI6IksyQm93aVpGZ0dJN3kzTTMiLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.6NvaCmtoZrDUTa_jH6aXQdiKX1N3yoRKoX1w7y2vthA"
+					}
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"status\": \"processing\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{baseURL}}/orders/2/status"
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		}
+	]
+}
