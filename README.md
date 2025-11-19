@@ -1,4 +1,4 @@
-# Project README – Updated with Order Status Workflow
+# LaraCom – E-Commerce Order Management System
 
 ## Overview
 
